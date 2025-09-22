@@ -1,0 +1,117 @@
+:root {
+  --primary: #00a86b;
+  --primary-dark: #008055;
+  --accent: #ff6b6b;
+  --dark: #343a40;
+  --light-gray: #e9ecef;
+  --gray: #6c757d;
+}
+
+body {
+  background: #f5f5f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+  min-height: 100vh;
+  color: var(--dark);
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 168, 107, 0.2);
+}
+
+h1 {
+  color: var(--primary);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Simple mixed-color header for dashboard */
+body > .container > h1 {
+  background: linear-gradient(90deg, #1976d2 0%, #43cea2 100%);
+  color: #fff;
+  padding: 24px 0;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 12px rgba(25, 118, 210, 0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  border: 1px solid var(--light-gray);
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: var(--primary);
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.no-bids {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--gray);
+  margin-top: 40px;
+}
+
+.btn-clear {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  display: block;
+  margin: 0 auto;
+}
+
+.btn-clear:hover {
+  background-color: #cc5656;
+}
+
+a.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Cancel button style */
+.btn-cancel {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.btn-cancel:hover {
+  background-color: #cc3a3a;
+}

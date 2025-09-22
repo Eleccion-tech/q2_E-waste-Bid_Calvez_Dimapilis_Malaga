@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Waste Trading Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+ 
+  <button id="logout-btn" style="position:fixed;top:20px;right:20px;z-index:2000;display:none;" class="btn btn-outline">Logout</button>
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <span class="logo-icon">♻️</span>
+          E-Waste Bid
+        </a>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#items">Browse Items</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#footer">Contact</a></li>
+          <li class="dropdown">
+            <button class="dropbtn">More ▾</button>
+            <div class="dropdown-content">
+              <a href="dashboard.html">Dashboard</a>
+              <div style="height:12px;"></div>
+              <a href="sellingdashboard.html">Selling Dashboard</a>
+            </div>
+          </li>
+        </ul>
+        <div class="mobile-menu-btn">☰</div>
+      </nav>
+    </div>
+  </header>
+
+ 
+  <section class="hero">
+    <div class="container">
+      <h1>Buy & Sell E-Waste Responsibly</h1>
+      <p>
+        Join our platform to bid on electronic waste items, find valuable
+        components, and contribute to a sustainable future by reducing e-waste.
+      </p>
+      <a href="#items" class="btn">Browse Items</a>
+  <a href="sell.html" class="btn btn-secondary" style="margin-left: 10px;">Sell Items</a>
+    </div>
+  </section>
+  
+  <section class="ewaste-info">
+    <div class="container">
+      <div class="ewaste-icons">
+        <span class="ew-icon">💻</span>
+        <span class="ew-icon">📱</span>
+        <span class="ew-icon">🔋</span>
+        <span class="ew-icon">♻️</span>
+        <span class="ew-icon">🖨️</span>
+      </div>
+      <h2>What is E-Waste Bidding?</h2>
+      <p>
+        E-waste bidding is a modern approach to recycling and reusing electronic devices. Instead of discarding old electronics, users can list their items for auction, allowing others to bid and purchase them for reuse or recycling. This process helps reduce environmental impact, promotes responsible disposal, and gives valuable components a second life.
+      </p>
+      <ul>
+        <li><strong>How it works:</strong> Sellers list e-waste items with details and images. Buyers place bids, and the highest bidder wins the item when the auction ends.</li>
+        <li><strong>Benefits:</strong> Earn money from unused electronics, find affordable parts, and help keep hazardous materials out of landfills.</li>
+        <li><strong>Security:</strong> Our platform ensures safe transactions and protects your data throughout the bidding process.</li>
+        <li><strong>Community:</strong> Join a growing network of responsible buyers and sellers working together for a cleaner planet.</li>
+      </ul>
+      <p>
+        Start bidding today and be part of the solution to e-waste pollution!
+      </p>
+    </div>
+  </section>
+
+
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>List or Browse</h3>
+          <p>List your e-waste items or browse available listings from others.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Place Your Bid</h3>
+          <p>Place competitive bids on items you're interested in purchasing.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Win & Collect</h3>
+          <p>
+            If you have the winning bid, arrange pickup or delivery of your item.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="items">
+    <div class="container">
+      <h2 class="section-title">Available E-Waste Items</h2>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="computers">Computers</button>
+        <button class="filter-btn" data-filter="phones">Phones</button>
+        <button class="filter-btn" data-filter="components">Components</button>
+         
+      </div>
+
+      <div class="items-grid">
+      
+        <div class="item-card" data-category="computers">
+          <div class="item-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/40713bab-af7d-45d7-a8bb-8c1fc3801e2b.png"
+              alt="Used laptop with minor scratches on the cover, keyboard well-maintained"
+            />
+          </div>
+          <div class="item-details">
+            <h3 class="item-title">Dell Latitude Laptop</h3>
+            <p class="item-desc">
+              i5 Processor, 8GB RAM, 256GB SSD. Minor wear but fully functional.
+            </p>
+            <div class="item-meta">
+              <div class="item-price">Current: $120</div>
+              <div class="item-time">2d 4h left</div>
+            </div>
+            <button class="btn btn-outline place-bid" data-id="1">
+              Place Bid
+            </button>
+          </div>
+        </div>
+
+       
+        <div class="item-card" data-category="phones">
+          <div class="item-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e50cfd7c-5838-4769-9c7e-3d45f9cde933.png"
+              alt="Collection of various smartphone models with different sizes and colors"
+            />
+          </div>
+          <div class="item-details">
+            <h3 class="item-title">Smartphone Lot (5 devices)</h3>
+            <p class="item-desc">
+              Mixed condition smartphones for parts or repair.
+            </p>
+            <div class="item-meta">
+              <div class="item-price">Current: $75</div>
+              <div class="item-time">1d 8h left</div>
+            </div>
+            <button class="btn btn-outline place-bid" data-id="2">
+              Place Bid
+            </button>
+          </div>
+        </div>
+
+       
+        <div class="item-card" data-category="components">
+          <div class="item-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/60c51cb0-fa68-4956-b828-a2884e26b64a.png"
+              alt="Collection of graphics processing units with cooling fans visible"
+            />
+          </div>
+          <div class="item-details">
+            <h3 class="item-title">GPU Bundle (3 cards)</h3>
+            <p class="item-desc">NVIDIA and AMD graphics cards, tested working.</p>
+            <div class="item-meta">
+              <div class="item-price">Current: $200</div>
+              <div class="item-time">3d 12h left</div>
+            </div>
+            <button class="btn btn-outline place-bid" data-id="3">
+              Place Bid
+            </button>
+          </div>
+        </div>
+
+    
+        <div class="item-card" data-category="other">
+          <div class="item-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/042cae60-4f63-41b4-b533-924f190265e8.png"
+              alt="Rack server unit with multiple drive bays and status indicators"
+            />
+          </div>
+          <div class="item-details">
+            <h3 class="item-title">Server Rack Components</h3>
+            <p class="item-desc">
+              Various server parts including drives, RAM, and controllers.
+            </p>
+            <div class="item-meta">
+              <div class="item-price">Current: $150</div>
+              <div class="item-time">4d 6h left</div>
+            </div>
+            <button class="btn btn-outline place-bid" data-id="4">
+              Place Bid
+            </button>
+          </div>
+        </div>
+
+        
+        <div class="item-card" data-category="computers">
+          <div class="item-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/46c3e2b8-00d2-42ab-bf2a-54c7a9e476ab.png"
+              alt="Tower desktop computer with visible ports and expansion slots"
+            />
+          </div>
+          <div class="item-details">
+            <h3 class="item-title">Desktop Computer</h3>
+            <p class="item-desc">AMD Ryzen 5, 16GB RAM, 1TB HDD. Includes monitor.</p>
+            <div class="item-meta">
+              <div class="item-price">Current: $180</div>
+              <div class="item-time">5d 2h left</div>
+            </div>
+            <button class="btn btn-outline place-bid" data-id="5">
+              Place Bid
+            </button>
+          </div>
+        </div>
+
+       
+        <div class="item-card" data-category="phones">
+          <div class="item-image">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f2aeb3a1-6f5a-4add-ab54-f6ba2f6c2a5a.png"
+              alt="Assorted tablets of various brands and sizes in mixed condition"
+            />
+          </div>
+          <div class="item-details">
+            <h3 class="item-title">Tablets for Parts (4 units)</h3>
+            <p class="item-desc">
+              Mixed condition tablets, screens intact but some functionality
+              issues.
+            </p>
+            <div class="item-meta">
+              <div class="item-price">Current: $90</div>
+              <div class="item-time">2d 10h left</div>
+            </div>
+            <button class="btn btn-outline place-bid" data-id="6">
+              Place Bid
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-overlay" id="bid-modal">
+    <div class="modal">
+      <div class="close-modal">&times;</div>
+      <h2>Place Your Bid</h2>
+      <div class="current-bid">
+        <p>
+          Current Bid: <span id="current-bid-amount">$0</span>
+        </p>
+        <p>
+          Time Left: <span id="time-left">2 days</span>
+        </p>
+      </div>
+      <form class="bid-form">
+        <label for="bid-amount">Your Bid Amount ($)</label>
+        <input type="number" id="bid-amount" min="0" step="1" required />
+        <button type="submit" class="btn">Submit Bid</button>
+      </form>
+    </div>
+  </div>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3>E-Waste Bid</h3>
+          <p>
+            Making e-waste recycling accessible and rewarding through our
+            bidding platform.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">t</a>
+            <a href="#" class="social-icon">in</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#items">Browse Items</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#">Sell Items</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Support</h3>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p>Subscribe to get updates on new items</p>
+          <form>
+            <input
+              type="email"
+              placeholder="Your email"
+              required
+              style="
+                width: 100%;
+                padding: 12px;
+                margin-bottom: 10px;
+                border-radius: 4px;
+                border: none;
+              "
+            />
+            <button type="submit" class="btn" style="width: 100%">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2023 E-Waste Bid. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

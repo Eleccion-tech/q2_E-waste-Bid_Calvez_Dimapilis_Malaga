@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sell an Item - E-Waste Bid</title>
+  <link rel="stylesheet" href="sell.css" />
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-link">&larr; Back to Marketplace</a>
+    <h1>Sell an E-Waste Item</h1>
+    <form id="sell-form" enctype="multipart/form-data">
+      <div class="form-group">
+        <label for="item-title">Item Title</label>
+        <input type="text" id="item-title" required minlength="3" />
+      </div>
+      <div class="form-group">
+        <label for="item-description">Description</label>
+        <textarea id="item-description" rows="4" required minlength="10"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="item-category">Category</label>
+        <select id="item-category" required>
+          <option value="">Select category</option>
+          <option value="computers">Computers</option>
+          <option value="phones">Phones</option>
+          <option value="components">Components</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="item-amount">Asking Amount ($)</label>
+        <input type="number" id="item-amount" min="1" step="0.01" required />
+      </div>
+      <div class="form-group">
+        <label for="item-image">Upload Image</label>
+        <input type="file" id="item-image" accept="image/*" required />
+      </div>
+      <button type="submit" class="btn">Submit Item</button>
+    </form>
+
+    <div id="success-message" style="display:none; margin-top:20px; color: var(--primary); font-weight: 600;">
+      Your item has been submitted successfully!
+    </div>
+  </div>
+
+  <script src="sell.js"></script>
+</body>
+</html>
